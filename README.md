@@ -45,6 +45,12 @@ The project focuses on:
 
 ---
 
+# 👨‍🏫 Instructor
+
+## **Mohamed Assem**
+
+---
+
 # 📂 Project Resources
 
 | Resource | Link |
@@ -106,8 +112,6 @@ All four weeks were completed by 1 December 2026.
 | Mahmoud Abdel Moaty | Dashboard & DAX Lead | Designed the four dashboard pages, wrote the DAX measures, and built the KPI cards and visuals |
 | Khalid Khalifa | Data Cleaning & Data Model | Cleaned and transformed the dataset in Power Query, and built the data model and relationships |
 | Mohamed Rageh | Final Report & Presentation | Wrote the final report and prepared the PowerPoint presentation |
-
-**Instructor:** Mohamed Assem
 
 ---
 
@@ -178,6 +182,27 @@ The Calendar table covers 2012-01-01 to 2022-12-31 and is marked as the date tab
 | Training Taken / Training Offered | Training used and available |
 | Training Utilization | Training Taken ÷ Training Offered |
 | Total Reviews | Number of performance reviews |
+
+---
+
+# 📈 KPIs
+
+| KPI | Value |
+| --- | ----- |
+| Employee Count | 1,470 |
+| Attrition Count | 237 |
+| Attrition Rate | 16.12% |
+| Avg Salary | 112.96K |
+| Avg Age | 28.99 |
+| Total Reviews | 6,709 |
+| Avg Self Rating | 3.98 |
+| Avg Manager Rating | 3.47 |
+| Avg Job Satisfaction | 3.43 |
+| Avg Environment Satisfaction | 3.87 |
+| Avg Relationship Satisfaction | 3.43 |
+| Training Taken | 6,825 |
+| Training Offered | 13,505 |
+| Training Utilization | 50.54% |
 
 ---
 
